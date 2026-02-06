@@ -1,7 +1,7 @@
 [versions]
-springBoot = "3.3.5"
-kotlinx = "1.8.1"
-kotlin = "1.9.25"
+springBoot = "3.5.3"
+kotlinx = "1.10.2"
+kotlin = "2.2.0"
 
 [libraries]
 springBootWebflux = { group = "org.springframework.boot", name = "spring-boot-starter-webflux", version.ref = "springBoot" }
